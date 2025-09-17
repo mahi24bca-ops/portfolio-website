@@ -1,0 +1,43 @@
+.blog {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgb(176, 107, 104);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* Banner */
+.blog-banner {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: rgb(123, 183, 206);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.blog-banner h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.blog-date {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Blog Content */
+.blog-content {
+  padding: 30px 40px;
+  line-height: 1.8;
+  font-size: 16px;
+  color: #333;
+}
+
+.blog-content p {
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.blog-content strong {
+  color: #0f1922;
+}
